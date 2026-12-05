@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free AI resources for authors, podcasters and content creators</title>
+<meta name="description" content="A curated, filterable directory of free AI tools and rights-safe media for writers, podcasters and content creators.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the directory</a>
+<header class="wrap">
+  <p class="eyebrow">Free-forever tools and free plans</p>
+  <h1>Free AI resources for authors and creators</h1>
+  <p class="lede">A checked directory of no-cost tools for drafting, editing, narration, cover design,
+  publishing, research and launch marketing. Every entry links to the provider's own page, notes what
+  the free tier actually includes, and flags whether commercial use is allowed or needs a terms check.</p>
+  <p class="meta" id="build-meta"></p>
+</header>
+
+<main id="main" class="wrap">
+  <section class="controls" aria-label="Filter the directory">
+    <label class="search">
+      <span>Search</span>
+      <input id="q" type="search" placeholder="e.g. epub, narration, newsletter" autocomplete="off">
+    </label>
+    <div class="chips" id="categories" role="group" aria-label="Filter by category"></div>
+    <label class="use">
+      <span>Commercial use</span>
+      <select id="use">
+        <option value="all">Any</option>
+        <option value="yes">Allowed</option>
+        <option value="check">Check terms</option>
+      </select>
+    </label>
+  </section>
+
+  <p class="count" id="count" aria-live="polite"></p>
+  <ul class="cards" id="cards"></ul>
+  <p class="empty" id="empty" hidden>Nothing matches those filters. Try a shorter search or clear a filter.</p>
+
+  <section class="notes">
+    <h2>How to read this directory</h2>
+    <ul>
+      <li><strong>Allowed</strong> means the provider's own licence or terms permit commercial use of what you create.</li>
+      <li><strong>Check terms</strong> means the tool is free, but the licence of outputs, models or assets has conditions you must read before publishing or selling.</li>
+      <li>Free tiers change. Each card was checked on the date at the top of the page; confirm limits on the provider's page before you rely on them.</li>
+      <li>For stock media, keep a copy of the licence shown on the asset page with your project files.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Built as a static site: open <code>index.html</code> directly, no server needed.
+  Data lives in <code>data/resources.json</code>; rebuild the browser bundle with <code>node scripts/build.js</code>.</p>
+</footer>
+
+<script src="assets/resources.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

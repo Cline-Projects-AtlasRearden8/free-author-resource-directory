@@ -1,0 +1,12 @@
+{
+  "name": "free-author-resource-directory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A curated, filterable directory of free AI tools and rights-safe media for authors, podcasters and content creators.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node --test tests/verify.test.js",
+    "check:links": "node scripts/check-links.js"
+  }
+}

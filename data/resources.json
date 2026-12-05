@@ -1,0 +1,372 @@
+[
+  {
+    "name": "Google AI Studio",
+    "category": "writing",
+    "url": "https://aistudio.google.com",
+    "what": "Browser workspace for Google's Gemini models: drafting, outlining, rewriting, and long-document summarising.",
+    "free_terms": "No-card free tier with per-model usage limits.",
+    "commercial_use": "check",
+    "licence_note": "Governed by Google's terms; check the current Gemini API free-tier terms before commercial use.",
+    "tags": ["drafting", "outlining", "summarising"]
+  },
+  {
+    "name": "ChatGPT Free",
+    "category": "writing",
+    "url": "https://chatgpt.com",
+    "what": "General writing assistant for brainstorming, chapter outlines, blurb drafts, and rewriting.",
+    "free_terms": "Free plan with usage caps; no card required.",
+    "commercial_use": "check",
+    "licence_note": "OpenAI terms apply to outputs; review the current terms for commercial publishing.",
+    "tags": ["brainstorming", "blurbs", "rewriting"]
+  },
+  {
+    "name": "Claude Free",
+    "category": "writing",
+    "url": "https://claude.ai",
+    "what": "Long-context writing assistant that handles whole chapters or manuscript sections for critique and revision.",
+    "free_terms": "Free plan with daily message limits.",
+    "commercial_use": "check",
+    "licence_note": "Anthropic terms apply; check output and commercial-use terms.",
+    "tags": ["long context", "critique", "revision"]
+  },
+  {
+    "name": "Microsoft Copilot",
+    "category": "writing",
+    "url": "https://copilot.microsoft.com",
+    "what": "Free chat assistant with web grounding, useful for quick fact checks and first-draft research.",
+    "free_terms": "Free with a Microsoft account.",
+    "commercial_use": "check",
+    "licence_note": "Microsoft terms apply; verify outputs before publishing.",
+    "tags": ["research", "drafting"]
+  },
+  {
+    "name": "Le Chat (Mistral)",
+    "category": "writing",
+    "url": "https://chat.mistral.ai",
+    "what": "Mistral's chat assistant, a free alternative for drafting, editing, and summarising.",
+    "free_terms": "Free plan with usage limits.",
+    "commercial_use": "check",
+    "licence_note": "Mistral terms apply.",
+    "tags": ["drafting", "summarising"]
+  },
+  {
+    "name": "Ollama",
+    "category": "writing",
+    "url": "https://ollama.com",
+    "what": "Runs open-weight language models entirely on your own computer, so drafts never leave the machine.",
+    "free_terms": "Free, open source, no account.",
+    "commercial_use": "yes",
+    "licence_note": "Software is MIT-licensed. Each downloaded model has its own licence; check the model page.",
+    "tags": ["local", "private", "offline"]
+  },
+  {
+    "name": "LM Studio",
+    "category": "writing",
+    "url": "https://lmstudio.ai",
+    "what": "Desktop app for downloading and chatting with local models, with a simple GUI and local API server.",
+    "free_terms": "Free desktop app.",
+    "commercial_use": "check",
+    "licence_note": "App terms plus the licence of each model you download.",
+    "tags": ["local", "private", "offline"]
+  },
+  {
+    "name": "LanguageTool",
+    "category": "editing",
+    "url": "https://languagetool.org",
+    "what": "Grammar, spelling, and style checker with a browser extension and desktop app.",
+    "free_terms": "Free checks with a daily limit; the core is open source and can be self-hosted.",
+    "commercial_use": "check",
+    "licence_note": "Core is LGPL-2.1; hosted free-tier terms differ from self-hosted use.",
+    "tags": ["grammar", "proofreading"]
+  },
+  {
+    "name": "Grammarly Free",
+    "category": "editing",
+    "url": "https://www.grammarly.com",
+    "what": "Real-time spelling, grammar, and clarity suggestions in the browser and desktop apps.",
+    "free_terms": "Free plan covers core corrections; premium features are paid.",
+    "commercial_use": "check",
+    "licence_note": "Grammarly terms apply to the service; your text stays yours under their terms.",
+    "tags": ["grammar", "clarity"]
+  },
+  {
+    "name": "DeepL Free",
+    "category": "editing",
+    "url": "https://www.deepl.com",
+    "what": "High-quality machine translation for translated editions, foreign-rights pitches, and bilingual blurbs.",
+    "free_terms": "Free tier with a character cap per period.",
+    "commercial_use": "check",
+    "licence_note": "DeepL terms apply; have a human review translated text before publishing.",
+    "tags": ["translation", "foreign rights"]
+  },
+  {
+    "name": "Google Docs",
+    "category": "writing",
+    "url": "https://docs.google.com",
+    "what": "Free browser word processor with comments, suggestion mode, and version history for beta-reader rounds.",
+    "free_terms": "Free with a Google account.",
+    "commercial_use": "yes",
+    "licence_note": "You keep ownership of your documents under Google's terms.",
+    "tags": ["drafting", "collaboration"]
+  },
+  {
+    "name": "LibreOffice",
+    "category": "writing",
+    "url": "https://www.libreoffice.org",
+    "what": "Free offline office suite; Writer handles manuscripts and exports DOCX and PDF.",
+    "free_terms": "Free, open source, no account.",
+    "commercial_use": "yes",
+    "licence_note": "MPL-2.0; documents you create are yours.",
+    "tags": ["offline", "docx", "manuscript"]
+  },
+  {
+    "name": "Sigil",
+    "category": "publishing",
+    "url": "https://sigil-ebook.com",
+    "what": "EPUB editor for cleaning up ebook structure, metadata, and table of contents by hand.",
+    "free_terms": "Free, open source.",
+    "commercial_use": "yes",
+    "licence_note": "GPL-3.0; ebooks you produce are yours.",
+    "tags": ["epub", "ebook", "metadata"]
+  },
+  {
+    "name": "Calibre",
+    "category": "publishing",
+    "url": "https://calibre-ebook.com",
+    "what": "Ebook manager and converter: build EPUB/MOBI, fix metadata, and preview on device profiles.",
+    "free_terms": "Free, open source.",
+    "commercial_use": "yes",
+    "licence_note": "GPL-3.0; output files are yours.",
+    "tags": ["epub", "mobi", "conversion"]
+  },
+  {
+    "name": "Pandoc",
+    "category": "publishing",
+    "url": "https://pandoc.org",
+    "what": "Command-line converter between Markdown, DOCX, EPUB, and PDF for repeatable manuscript builds.",
+    "free_terms": "Free, open source.",
+    "commercial_use": "yes",
+    "licence_note": "GPL-2.0-or-later; output files are yours.",
+    "tags": ["markdown", "docx", "epub"]
+  },
+  {
+    "name": "Reedsy Book Editor",
+    "category": "publishing",
+    "url": "https://reedsy.com/write-a-book",
+    "what": "Free browser editor that formats manuscripts and exports print-ready PDF and EPUB files.",
+    "free_terms": "Free editor and exports; paid marketplace services are separate.",
+    "commercial_use": "check",
+    "licence_note": "Reedsy terms apply; you keep rights to your manuscript.",
+    "tags": ["formatting", "export", "epub"]
+  },
+  {
+    "name": "Kindle Create",
+    "category": "publishing",
+    "url": "https://kdp.amazon.com",
+    "what": "Amazon's free tool for turning a manuscript into a Kindle ebook or paperback interior, with previewer.",
+    "free_terms": "Free download inside Kindle Direct Publishing.",
+    "commercial_use": "check",
+    "licence_note": "Amazon KDP terms apply to anything you publish through it.",
+    "tags": ["kindle", "paperback", "preview"]
+  },
+  {
+    "name": "Audacity",
+    "category": "audio",
+    "url": "https://www.audacityteam.org",
+    "what": "Free audio editor for narration cleanup, noise reduction, and simple podcast assembly.",
+    "free_terms": "Free, open source.",
+    "commercial_use": "yes",
+    "licence_note": "GPL-3.0; recordings you edit are yours.",
+    "tags": ["narration", "noise reduction", "podcast"]
+  },
+  {
+    "name": "Auphonic",
+    "category": "audio",
+    "url": "https://auphonic.com",
+    "what": "Automatic audio cleanup: levels, noise, and loudness for podcast episodes and audiobook chapters.",
+    "free_terms": "Free processing hours each month.",
+    "commercial_use": "check",
+    "licence_note": "Auphonic terms apply; you keep rights to your recordings.",
+    "tags": ["loudness", "podcast", "cleanup"]
+  },
+  {
+    "name": "Whisper",
+    "category": "audio",
+    "url": "https://github.com/openai/whisper",
+    "what": "Open-source speech-to-text you run locally for transcripts and subtitles, with no per-minute fees.",
+    "free_terms": "Free, open source; runs on your own hardware.",
+    "commercial_use": "yes",
+    "licence_note": "MIT-licensed code; model weights are MIT as well.",
+    "tags": ["transcription", "subtitles", "local"]
+  },
+  {
+    "name": "OBS Studio",
+    "category": "video",
+    "url": "https://obsproject.com",
+    "what": "Free recorder and streamer for author videos, webinars, and screen-share tutorials.",
+    "free_terms": "Free, open source.",
+    "commercial_use": "yes",
+    "licence_note": "GPL-2.0; recordings you make are yours.",
+    "tags": ["recording", "streaming", "screen share"]
+  },
+  {
+    "name": "DaVinci Resolve",
+    "category": "video",
+    "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+    "what": "Professional video editor with a genuinely capable free version for book trailers and social clips.",
+    "free_terms": "Free version; Studio features are paid.",
+    "commercial_use": "yes",
+    "licence_note": "Free version permits commercial work; some effects are Studio-only.",
+    "tags": ["editing", "book trailer", "social clips"]
+  },
+  {
+    "name": "Kdenlive",
+    "category": "video",
+    "url": "https://kdenlive.org",
+    "what": "Open-source video editor that is lighter than Resolve for short promo clips and chapter teasers.",
+    "free_terms": "Free, open source.",
+    "commercial_use": "yes",
+    "licence_note": "GPL-2.0-or-later.",
+    "tags": ["editing", "social clips"]
+  },
+  {
+    "name": "GIMP",
+    "category": "images",
+    "url": "https://www.gimp.org",
+    "what": "Free image editor for cover mock-ups, ad variants, and cleaning up scanned artwork.",
+    "free_terms": "Free, open source.",
+    "commercial_use": "yes",
+    "licence_note": "GPL-3.0; images you create are yours.",
+    "tags": ["cover design", "image editing"]
+  },
+  {
+    "name": "Inkscape",
+    "category": "images",
+    "url": "https://inkscape.org",
+    "what": "Free vector editor for logos, diagram-style covers, and print-safe SVG artwork.",
+    "free_terms": "Free, open source.",
+    "commercial_use": "yes",
+    "licence_note": "GPL-2.0-or-later; artwork you create is yours.",
+    "tags": ["vector", "logo", "cover design"]
+  },
+  {
+    "name": "Canva Free",
+    "category": "images",
+    "url": "https://www.canva.com",
+    "what": "Template-driven design for social graphics, quote cards, and simple book promos.",
+    "free_terms": "Free plan; many premium templates and assets are locked.",
+    "commercial_use": "check",
+    "licence_note": "Canva's content licence restricts some uses; check the licence for each asset before print or resale.",
+    "tags": ["templates", "social graphics"]
+  },
+  {
+    "name": "Unsplash",
+    "category": "rights-safe-media",
+    "url": "https://unsplash.com",
+    "what": "High-resolution photography for covers, blog headers, and promo images.",
+    "free_terms": "Free to download and use.",
+    "commercial_use": "yes",
+    "licence_note": "Unsplash Licence allows commercial use without attribution; do not sell unaltered copies or imply endorsement.",
+    "tags": ["photos", "cover", "commercial"]
+  },
+  {
+    "name": "Pexels",
+    "category": "rights-safe-media",
+    "url": "https://www.pexels.com",
+    "what": "Free stock photos and video clips for book promotion and author websites.",
+    "free_terms": "Free to download and use.",
+    "commercial_use": "yes",
+    "licence_note": "Pexels Licence permits commercial use and modification; attribution is not required.",
+    "tags": ["photos", "video", "commercial"]
+  },
+  {
+    "name": "Openverse",
+    "category": "rights-safe-media",
+    "url": "https://openverse.org",
+    "what": "Search engine for openly licensed images and audio, with the licence shown on each result.",
+    "free_terms": "Free search; results carry their own licences.",
+    "commercial_use": "check",
+    "licence_note": "Licence varies per item: CC0 and CC BY allow commercial use, NC licences do not. Check each result.",
+    "tags": ["creative commons", "images", "audio"]
+  },
+  {
+    "name": "Freesound",
+    "category": "rights-safe-media",
+    "url": "https://freesound.org",
+    "what": "Library of user-uploaded sound effects and ambience for trailers, podcasts, and audiobooks.",
+    "free_terms": "Free with an account; download limits apply.",
+    "commercial_use": "check",
+    "licence_note": "Each sound has its own Creative Commons licence; filter by licence before use.",
+    "tags": ["sound effects", "creative commons", "trailer"]
+  },
+  {
+    "name": "Project Gutenberg",
+    "category": "research",
+    "url": "https://www.gutenberg.org",
+    "what": "Over 70,000 public-domain ebooks for research, quotation, and adaptation source material.",
+    "free_terms": "Free, no account needed.",
+    "commercial_use": "yes",
+    "licence_note": "Public domain in the US; check the copyright status in your own country and Gutenberg's trademark rules.",
+    "tags": ["public domain", "research", "classics"]
+  },
+  {
+    "name": "Library of Congress Free to Use",
+    "category": "research",
+    "url": "https://www.loc.gov/free-to-use",
+    "what": "Curated sets of images and prints the Library of Congress has flagged as free to use, with rights notes.",
+    "free_terms": "Free, no account needed.",
+    "commercial_use": "yes",
+    "licence_note": "Rights status varies by set; read the note on each collection before commercial use.",
+    "tags": ["public domain", "images", "research"]
+  },
+  {
+    "name": "Zotero",
+    "category": "research",
+    "url": "https://www.zotero.org",
+    "what": "Free reference manager that captures sources, formats citations, and keeps notes for nonfiction projects.",
+    "free_terms": "Free app with 300 MB online storage; sync can stay local.",
+    "commercial_use": "yes",
+    "licence_note": "AGPL-3.0; your library and notes are yours.",
+    "tags": ["citations", "research", "notes"]
+  },
+  {
+    "name": "MailerLite Free",
+    "category": "marketing",
+    "url": "https://www.mailerlite.com",
+    "what": "Email newsletter tool for reader lists and launch sequences, with automation on the free plan.",
+    "free_terms": "Free plan up to a subscriber cap.",
+    "commercial_use": "check",
+    "licence_note": "MailerLite terms apply to the account and sending; your list stays yours.",
+    "tags": ["newsletter", "launch", "automation"]
+  },
+  {
+    "name": "Buttondown Free",
+    "category": "marketing",
+    "url": "https://buttondown.com",
+    "what": "Simple newsletter service with Markdown writing and a free tier for small lists.",
+    "free_terms": "Free plan under a subscriber cap.",
+    "commercial_use": "check",
+    "licence_note": "Buttondown terms apply.",
+    "tags": ["newsletter", "markdown"]
+  },
+  {
+    "name": "Buffer Free",
+    "category": "marketing",
+    "url": "https://buffer.com",
+    "what": "Schedules posts to a few social channels so release-week promotion does not need daily attention.",
+    "free_terms": "Free plan for a small number of channels and queued posts.",
+    "commercial_use": "check",
+    "licence_note": "Buffer terms apply; platform terms apply to each post.",
+    "tags": ["social media", "scheduling", "launch"]
+  },
+  {
+    "name": "Spotify for Podcasters",
+    "category": "audio",
+    "url": "https://podcasters.spotify.com",
+    "what": "Free podcast hosting and distribution to major listening apps, with basic episode analytics.",
+    "free_terms": "Free hosting and distribution.",
+    "commercial_use": "check",
+    "licence_note": "Spotify terms apply to hosted audio.",
+    "tags": ["podcast", "hosting", "distribution"]
+  }
+]
